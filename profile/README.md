@@ -20,4 +20,4 @@ Lab members routinely deploy and build software utilizing:
 | Thesis / Topic | Authors / Students | Repository |
 | :--- | :--- | :--- |
 | [A Novel Autoencoder Design for Bi-exponential Fluorescence Lifetime Imaging](https://researchworks.creighton.edu/esploro/outputs/graduate/A-Novel-Autoencoder-Design-for-Bi-exponential/991006280711502656) | Matt Georgesen | [Matt-Georgesen-Thesis-2026-](https://github.com/CU-BORG/Matt-Georgesen-Thesis-2026-) |
-| [Magnetically Induced Forces on Temporary Epicardial Leads: Experimental Device Development and Clinical Testing](https://researchworks.creighton.edu/esploro/outputs/991006281120902656) | Daniel Juarez Luna | [Daniel-Juarez-Luna--MRI-safety---2026]([https://github.com/CU-BORG/repo-name](https://github.com/CU-BORG/Daniel-Juarez-Luna--MRI-safety---2026) |
+| [Magnetically Induced Forces on Temporary Epicardial Leads: Experimental Device Development and Clinical Testing](https://researchworks.creighton.edu/esploro/outputs/991006281120902656) | Daniel Juarez Luna | [Daniel-Juarez-Luna--MRI-safety---2026](https://github.com/CU-BORG/Daniel-Juarez-Luna--MRI-safety---2026) |
