@@ -7,7 +7,7 @@ Welcome to the official repository for CU-BORG at Creighton University's Departm
 *   **Cellular Biomechanics:** Quantifying mechanical properties and viscoelasticity of cells using dual-beam optical stretchers (in collaboration with Dr. Andrew Ekpenyong).
 *   **Fluorescence Correlation Spectroscopy (FCS):** Investigating molecular configurations of GFP and tryptophan-containing proteins to decode cryopreservation mechanisms.
 *   **Single Molecule Biophysics:** Particularly focused on determining membrane protein stoichiometry
-*   **MRI Safety - Radiofrequency Heating, Mechanical Forces and Torques, Electrical Stimulation ** 
+*   **MRI Safety - Radiofrequency Heating, Mechanical Forces and Torques, Electrical Stimulation:** Developing tools, both experimental and pedagogical, to better characterize the risks associated MRI of patients presenting with abandoned temporary epicardial pacing leads.
 ## 🛠️ Lab Techniques
 Lab members routinely deploy and build software utilizing:
 *   **Data Analysis & Modeling:** Python, MATLAB, R, and Mathematica.
